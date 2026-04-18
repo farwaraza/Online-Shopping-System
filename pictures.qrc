@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/pictures">
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item1.webp</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item2.jpg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item3.jpg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item4.jpg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item5.jpg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item6.jpg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/item1.0.jpg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/applewatch.jpeg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/samsungwatch.jpeg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/sonyheaphones.jpeg</file>
+        <file>build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/images/background.jpg</file>
+    </qresource>
+    <qresource prefix="/"/>
+</RCC>
